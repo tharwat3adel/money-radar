@@ -1,0 +1,25 @@
+name: hassala_ai
+description: Money Radar — إدارة مصاريف بالذكاء الاصطناعي للسوق المصري
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2          # إدارة حالة بسيطة (بديل خفيف عن Riverpod)
+  dio: ^5.7.0               # HTTP + رفع ملفات multipart
+  image_picker: ^1.1.2      # كاميرا + معرض
+  fl_chart: ^0.69.0         # رسوم بيانية للفئات
+  intl: ^0.19.0             # تنسيق أرقام وتواريخ بالعربي
+  permission_handler: ^11.3.1
+  telephony: ^0.2.0         # SMS Listener على Android (للـ Demo)
+  shared_preferences: ^2.2.3  # حفظ اختيار اللغة على الجهاز
+  url_launcher: ^6.3.1      # فتح روابط المتاجر من شاشة «اشتري»
+  google_fonts: ^6.2.1      # خط Cairo — بيتحمّل مرة واحدة، ولو مفيش نت بيرجع للخط الافتراضي
+
+flutter:
+  uses-material-design: true

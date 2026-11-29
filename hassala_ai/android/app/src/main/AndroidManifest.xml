@@ -1,0 +1,7 @@
+<!-- اسم التطبيق اللي بيظهر للمستخدم: Money Radar.
+     الملف ده مقتطف صلاحيات بس — لما تعمل المشروع بـ flutter create،
+     حط android:label="Money Radar" في وسم <application> في الـ Manifest الكامل. -->
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.CAMERA"/>
+<uses-permission android:name="android.permission.RECEIVE_SMS"/>
+<uses-permission android:name="android.permission.READ_SMS"/>
